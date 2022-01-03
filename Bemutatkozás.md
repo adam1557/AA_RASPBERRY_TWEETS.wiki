@@ -1,0 +1,3 @@
+# Üdvözlünk a " Mikroelektromechanikai rendszerek GKNB_INTM020" tárgyra készült projektmunkánk wiki oldalán!
+
+Projektünk során egy Raspberry Pi alapú, AA_RASPBERRY_TWEETS nevezetű robot hoztunk létre, de ellentétben a Terminátor 3-ban látottakkal, rendkívül békés, sőt a mindennapi életünket nagyban segíti Tweetjeivel. Fegyver helyett csupán egy kamerával és egy AM2302-DHT22 hőmérséklet- és páratartalom-érzékelővel van felszerelve. A magyar nyelv mellett a Pythont érti meg. Hordozható, külseje fehér és piros színű.
