@@ -54,9 +54,9 @@ A Raspberryt könnyen beillesztettük a tokba, csak bele kellett pattintani.
 A CSI portba való illesztése, és a Raspberry bekapcsolása után a "Raspberry Pi Configuration utility" menüben engedélyezni kellett a kamera hozzáférést, ugyanis az alapértelmezetten letiltásra került, majd a konzol megnyitása után a `raspistill -o image.jpg` paranccsal tesztelhető is újonnan beszerelt kameránk.
 ### Szenzor - AM2302-DHT22
 Az összekötése nem volt nehéz dolog, azonban előtte szükségünk volt a lábak nyáklapra való forrasztására is, amit ezután a tutorial videó után könnyen abszolváltunk is. [Forrasztás TUTORIAL](https://www.youtube.com/watch?v=LH3E0l8aSqM) 
-Szenzor csatlakoztatása:
+Kép1:Szenzor csatlakoztatása
+Kép2:Raspberry Pi Zero W pinout 
 ![Szenzor csatlakoztatása:](https://i.stack.imgur.com/publF.jpg)
-Raspberry Pi Zero W pinout
 ![Raspberry Pi Zero W pinout](https://www.seeedstudio.com/blog/wp-content/uploads/2019/11/image-18.png)
 
 **# Kód részletezése**
