@@ -1,6 +1,8 @@
 # **Témaválasztás**
 Projektünknek azért a Twitter bot témát választottuk, ugyanis számunka a [Mikroelektromechanikai rendszerek](https://szelearning.sze.hu/mod/page/view.php?id=163542) tantárgyig ismeretlen volt a Raspberry Pi világa, így érdekesnek és lehetőségekkel telinek találtuk a Twitter fejlesztői fiókhozzáféréssel és a kis mikroszámítógép kombinációjával megnyíló lehetőségek tárházát.
 
+
+
 # **Tervezési fázis**
 ## **Melyik Raspberryt válasszuk?**
 Az első kérdésünkre sokáig kerestük a választ, ugyanis ez egy többismeretlenes egyenletnek bizonyult. A járványhelyzet végett kialakult chip-hiány azzal a negatív hatással volt a tervezésünkre, hogy Magyarországon a Webshopok 95%-a nem rendelkezett egyáltalán Raspberryvel, a maradék 5% is csak 2022-es szállít tudott garantálni. Így maradt a Facebook Marketplace, a Jófogás, és a Hardverapró. Több mint 8 eladóval való konzultáció után sikerült egyet vásárolnunk, mégpedig egy Raspberry Pi Zero W -t, amiben a külön modul nélkül használható a Bluetooth és a Wi-Fi szolgáltatás.
@@ -41,7 +43,11 @@ A kis Twitter robotunkon csak egyetlen USB-C port volt, azonban mi szerettünk v
 
 ![USB-HUB](https://2.pcx.hu/pcx_upload/termek-kepek/74/b/GembirdUHB-OTG-02OTG3portosUSB2.0HUB_1.jpeg)
 ### Twitter fejlesztői fiók igénylése
-A lehetőség mindenki számára adott, a következő: [Twitter fejlesztő leszek](https://developer.twitter.com ) linre kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
+A lehetőség mindenki számára adott, a következő: [Twitter fejlesztő leszek](https://developer.twitter.com ) linre kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni.
+
+Például: Mire lesz használva a fejlesztői hozzáférés? Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? stb...
+
+A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
 
 ![Twitter fejlesztoi fiok](https://miro.medium.com/max/1838/1*gRuxCZ9OMORkBWy8PiNU1g.png)
 
@@ -93,7 +99,7 @@ A CSI portba való illesztése, és a Raspberry bekapcsolása után a "Raspberry
 Az összekötése nem volt nehéz dolog, azonban előtte szükségünk volt a lábak nyáklapra való forrasztására is, amit ezután a tutorial videó után könnyen abszolváltunk is. [Forrasztás TUTORIAL](https://www.youtube.com/watch?v=LH3E0l8aSqM)
 
 
-Szenzor csatlakoztatása:
+### Szenzor csatlakoztatása:
 
 
 ![Szenzor csatlakoztatása:](https://i.stack.imgur.com/publF.jpg)
