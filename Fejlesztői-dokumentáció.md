@@ -16,12 +16,13 @@ A kezdeti internetről letöltött képek adatbázisban való tárolása, és az
 Emellett a viszonylag gyors, és pontos hőmérséklet és páratartalom mellett döntöttünk, ugyanis sok helyen ajánlották, és előszeretettel használják világszerte Raspberryvel kapcsolatos projektekhez.
 ### "Gépház"->Tok
 Az alapgép vásárlásakor járt hozzá egy tok is, azonban ehelyett egy másikat kellett beszereznünk, amit később a "felmerülő problémák" címszó alatt kifejtünk.
+![Tok](https://cdn.prohardver.hu/dl/upc/2021-10/1091085_39c83ed1-ed1e-4588-8197-6844f6d616d3_jpg.jpg)
 ### Mini HDMI to HDMI átalakító
 A Raspberry Pi Zero W-n egy Mini HDMI port található, így a monitorhoz való csatlakoztatás végett szükségünk volt egy átalakítóra.
-
+![Mini HDMi to HDMi](https://3.pcx.hu/pcx_upload/termek-kepek/11/b/AkygaAK-AD-04HDMI-miniHDMItalakt_1.jpg)
 ### USB HUB - Gembird UHB-OTG-02 OTG 3 portos USB2.0 HUB
 A kis Twitter robotunkon csak egyetlen USB-C port volt, azonban mi szerettünk volna csatlakoztatni hozzá billentyűzetet és egeret is, így szükségünk volt egy USB HUB-ra, ami egy USB-C-ből 2 USB-A és egy USB-C töltőhellyel rendelkezik. (Így már Pendriveot is tudtunk csatlakoztatni)
-
+![USB-HUB](https://2.pcx.hu/pcx_upload/termek-kepek/74/b/GembirdUHB-OTG-02OTG3portosUSB2.0HUB_1.jpeg)
 ### Twitter fejlesztői fiók igénylése
 A lehetőség mindenki számára adott, [LINK](https://developer.twitter.com )-re kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
 
@@ -52,7 +53,10 @@ A Raspberryt könnyen beillesztettük a tokba, csak bele kellett pattintani.
 ### Kamera
 A CSI portba való illesztése, és a Raspberry bekapcsolása után a "Raspberry Pi Configuration utility" menüben engedélyezni kellett a kamera hozzáférést, ugyanis az alapértelmezetten letiltásra került, majd a konzol megnyitása után a `raspistill -o image.jpg` paranccsal tesztelhető is újonnan beszerelt kameránk.
 ### Szenzor - AM2302-DHT22
-Az összekötése nem volt nehéz dolog, azonban előtte szükségünk volt a lábak nyáklapra való forrasztására is, amit ezután a tutorial videó után könnyen abszolváltunk is. [Forrasztás TUTORIAL](https://www.youtube.com/watch?v=LH3E0l8aSqM) ![Szenzor csatlakoztatása:](https://i.stack.imgur.com/publF.jpg)
+Az összekötése nem volt nehéz dolog, azonban előtte szükségünk volt a lábak nyáklapra való forrasztására is, amit ezután a tutorial videó után könnyen abszolváltunk is. [Forrasztás TUTORIAL](https://www.youtube.com/watch?v=LH3E0l8aSqM) 
+Szenzor csatlakoztatása:
+![Szenzor csatlakoztatása:](https://i.stack.imgur.com/publF.jpg)
+Raspberry Pi Zero W pinout
 ![Raspberry Pi Zero W pinout](https://www.seeedstudio.com/blog/wp-content/uploads/2019/11/image-18.png)
 
 **# Kód részletezése**
@@ -86,6 +90,6 @@ Az összekötése nem volt nehéz dolog, azonban előtte szükségünk volt a l�
 `api.update_with_media(foto_eleresiut, status=BEV+FO+BEF)` --> update_with_media lehetővé teszi a szöveg mellett a kép hozzáadását, míg a sima update csupán a szöveg hozzáadását engedi.
 
 **# Működés közben**
-Bemutatás előtt egy benti és egy kinti működési megvalósulást teszteltünk, amelyek megtekinthetőek itt: [A KÉT TESZT](https://twitter.com/Adamcapitain)
+Bemutatás előtt egy benti és egy kinti működési megvalósulást teszteltünk, amelyek megtekinthetőek itt: [KÉT TESZT](https://twitter.com/Adamcapitain)
 
 
