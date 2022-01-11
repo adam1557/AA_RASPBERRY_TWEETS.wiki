@@ -1,7 +1,7 @@
-**# Témaválasztás**
+# **Témaválasztás**
 Projektünknek azért a Twitter bot témát választottuk, ugyanis számunka a Mikroelektromechanikai rendszerekek tantárgyig ismeretlen volt a Raspberry Pi világa, így érdekesnek és lehetőségekkel telinek találtuk a Twitter fejlesztői fiókhozzáféréssel és a kis mikroszámítógép kombinációjával megnyíló lehetőségek tárházát.
 
-**#Tervezési fázis**
+#**Tervezési fázis**
 **## Melyik Raspberryt válasszuk?**
 Az első kérdésünkre sokáig kerestük a választ, ugyanis ez egy többismeretlenes egyenletnek bizonyult. A járványhelyzet végett kialakult chip-hiány azzal a negatív hatással volt a tervezésünkre, hogy Magyarországon a Webshopok 95%-a nem rendelkezett egyáltalán Raspberryvel, a maradék 5% is csak 2022-es szállít tudott garantálni. Így maradt a Facebook Marketplace, a Jófogás, és a Hardverapró. Több mint 8 eladóval való konzultáció után sikerült egyet vásárolnunk, mégpedig egy Raspberry Pi Zero W -t, amiben a külön modul nélkül használható a Bluetooth és a Wi-Fi szolgáltatás.
 
@@ -52,7 +52,7 @@ A Raspberryt könnyen beillesztettük a tokba, csak bele kellett pattintani.
 ### Kamera
 A CSI portba való illesztése, és a Raspberry bekapcsolása után a "Raspberry Pi Configuration utility" menüben engedélyezni kellett a kamera hozzáférést, ugyanis az alapértelmezetten letiltásra került, majd a konzol megnyitása után a `raspistill -o image.jpg` paranccsal tesztelhető is újonnan beszerelt kameránk.
 ### Szenzor - AM2302-DHT22
-Az összekötése nem volt nehéz dolog, azonban előtte szükségünk volt a lábak nyáklapra való forrasztására is, amit ezután a tutorial videó után könnyen abszolváltunk is. [Forrasztás TUTORIAL](https://www.youtube.com/watch?v=LH3E0l8aSqM) ![https://i.stack.imgur.com/publF.jpg](Szenzor csatlakoztatása)
+Az összekötése nem volt nehéz dolog, azonban előtte szükségünk volt a lábak nyáklapra való forrasztására is, amit ezután a tutorial videó után könnyen abszolváltunk is. [Forrasztás TUTORIAL](https://www.youtube.com/watch?v=LH3E0l8aSqM) ![Szenzor csatlakoztatása:](https://i.stack.imgur.com/publF.jpg)
 ![Raspberry Pi Zero W pinout](https://www.seeedstudio.com/blog/wp-content/uploads/2019/11/image-18.png)
 
 **# Kód részletezése**
