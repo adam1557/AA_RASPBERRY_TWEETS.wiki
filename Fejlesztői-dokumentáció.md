@@ -5,6 +5,8 @@ Projektünknek azért a Twitter bot témát választottuk, ugyanis számunka a M
 **## Melyik Raspberryt válasszuk?**
 Az első kérdésünkre sokáig kerestük a választ, ugyanis ez egy többismeretlenes egyenletnek bizonyult. A járványhelyzet végett kialakult chip-hiány azzal a negatív hatással volt a tervezésünkre, hogy Magyarországon a Webshopok 95%-a nem rendelkezett egyáltalán Raspberryvel, a maradék 5% is csak 2022-es szállít tudott garantálni. Így maradt a Facebook Marketplace, a Jófogás, és a Hardverapró. Több mint 8 eladóval való konzultáció után sikerült egyet vásárolnunk, mégpedig egy Raspberry Pi Zero W -t, amiben a külön modul nélkül használható a Bluetooth és a Wi-Fi szolgáltatás.
 
+![Raspberry Pi Zero W](https://cdn.prohardver.hu/dl/cnt/2017-02/135638s.jpg)
+
 ## **Hardver és Szoftver specifikációk**
 ### Tápegység
 Szükségünk volt egy tápra, amiből mindenképpen az eredetit szerettük volna megvásárolni, és nagy szerencsénkre gyorsan találtunk is egyet. 
@@ -53,7 +55,7 @@ Továbbá néhány feltételnek teljesülnie kell ahhoz, hogy a kódunk működh
 `six>=1.10.0`
 `PySocks>=1.5.7`
 
-**# Összeszerelés/Áramköri rajzok**
+# **Összeszerelés/Áramköri rajzok**
 ### Tok
 A Raspberryt könnyen beillesztettük a tokba, csak bele kellett pattintani.
 ### Kamera
@@ -161,6 +163,6 @@ Raspberry Pi Zero W pinout
 `api.update_with_media(foto_eleresiut, status=BEV+FO+BEF)` --> update_with_media lehetővé teszi a szöveg mellett a kép hozzáadását, míg a sima update csupán a szöveg hozzáadását engedi.
 
 # **Működés közben**
-Bemutatás előtt egy benti és egy kinti működési megvalósulást teszteltünk, amelyek megtekinthetőek itt: [KÉT TESZT](https://twitter.com/Adamcapitain)
+Bemutatás előtt egy benti és egy kinti működési megvalósulást teszteltünk, amelyek megtekinthetőek itt:  [A KÉT TESZT](https://twitter.com/Adamcapitain)
 
 
