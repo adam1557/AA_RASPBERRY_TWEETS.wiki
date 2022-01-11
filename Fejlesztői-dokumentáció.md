@@ -19,6 +19,7 @@ Az alapgép vásárlásakor járt hozzá egy tok is, azonban ehelyett egy másik
 ![Tok](https://cdn.prohardver.hu/dl/upc/2021-10/1091085_39c83ed1-ed1e-4588-8197-6844f6d616d3_jpg.jpg)
 ### Mini HDMI to HDMI átalakító
 A Raspberry Pi Zero W-n egy Mini HDMI port található, így a monitorhoz való csatlakoztatás végett szükségünk volt egy átalakítóra.
+<br />
 ![Mini HDMi to HDMi](https://3.pcx.hu/pcx_upload/termek-kepek/11/b/AkygaAK-AD-04HDMI-miniHDMItalakt_1.jpg)
 ### USB HUB - Gembird UHB-OTG-02 OTG 3 portos USB2.0 HUB
 A kis Twitter robotunkon csak egyetlen USB-C port volt, azonban mi szerettünk volna csatlakoztatni hozzá billentyűzetet és egeret is, így szükségünk volt egy USB HUB-ra, ami egy USB-C-ből 2 USB-A és egy USB-C töltőhellyel rendelkezik. (Így már Pendriveot is tudtunk csatlakoztatni)
