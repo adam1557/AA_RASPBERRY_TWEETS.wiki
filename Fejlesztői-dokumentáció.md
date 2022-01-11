@@ -1,5 +1,5 @@
 # **Témaválasztás**
-Projektünknek azért a Twitter bot témát választottuk, ugyanis számunka a [Mikroelektromechanikai rendszerek](https://szelearning.sze.hu/mod/page/view.php?id=163542) tantárgyig ismeretlen volt a Raspberry Pi világa, így érdekesnek és lehetőségekkel telinek találtuk a Twitter fejlesztői fiókhozzáféréssel és a kis mikroszámítógép kombinációjával megnyíló lehetőségek tárházát.
+Projektünknek témájaként azért egy Twitter-bot elkészítését választottuk, ugyanis számunka a [Mikroelektromechanikai rendszerek](https://szelearning.sze.hu/mod/page/view.php?id=163542) tantárgyig ismeretlen volt a Raspberry Pi világa, így érdekesnek és lehetőségekkel telinek találtuk a Twitter fejlesztői fiókhozzáféréssel és a kis mikroszámítógép kombinációjával megnyíló lehetőségek tárházát.
 
 
 
@@ -52,7 +52,7 @@ A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra kerül
 ![Twitter fejlesztoi fiok](https://miro.medium.com/max/1838/1*gRuxCZ9OMORkBWy8PiNU1g.png)
 
 ### Raspberry Pi OS
-Mmaga az operációs rendszer telepítése egyszerű, csupán egy SD kártya olvasására alkalmas laptop szükséges hozzá. Az OS letölthető ingyenesen a [raspberrypi.com](https://www.raspberrypi.com/software/operating-systems/) oldalról, telepítése pedig egyszerű: [Telepítési lépések](https://namerre.hu/raspberry-pi-os-operacios-rendszer-telepitese-a-raspberry-pi-mini-pc-re/)
+Maga az operációs rendszer telepítése egyszerű, csupán egy SD kártya olvasására alkalmas laptop szükséges hozzá. Az OS letölthető ingyenesen a [raspberrypi.com](https://www.raspberrypi.com/software/operating-systems/) oldalról, telepítése pedig egyszerű: [Telepítési lépések](https://namerre.hu/raspberry-pi-os-operacios-rendszer-telepitese-a-raspberry-pi-mini-pc-re/)
 
 
 ![Raspberry pi operating system](https://www.techcoil.com/blog/wp-content/uploads/Raspbian-Buster-first-time-setup-wizard-animation.gif)
