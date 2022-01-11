@@ -41,14 +41,16 @@ A kis Twitter robotunkon csak egyetlen USB-C port volt, azonban mi szerettünk v
 
 ![USB-HUB](https://2.pcx.hu/pcx_upload/termek-kepek/74/b/GembirdUHB-OTG-02OTG3portosUSB2.0HUB_1.jpeg)
 ### Twitter fejlesztői fiók igénylése
-A lehetőség mindenki számára adott, a: [TWITTER FEJLESZTŐ LESZEK](https://developer.twitter.com )likre kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
+A lehetőség mindenki számára adott, a: [Twitter fejlesztő leszek](https://developer.twitter.com ) linre kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
 
 ![Twitter fejlesztoi fiok](https://miro.medium.com/max/1838/1*gRuxCZ9OMORkBWy8PiNU1g.png)
 
 ### Raspberry Pi OS
-Mmaga az operációs rendszer telepítése egyszerű, csupán egy SD kártya olvasására alkalmas laptop szükséges hozzá. Az OS letölthető ingyenesen a [raspberrypi.com](https://www.raspberrypi.com/software/operating-systems/)-oldalról, telepítése pedig egyszerű: [Telepítési lépések](https://namerre.hu/raspberry-pi-os-operacios-rendszer-telepitese-a-raspberry-pi-mini-pc-re/)
+Mmaga az operációs rendszer telepítése egyszerű, csupán egy SD kártya olvasására alkalmas laptop szükséges hozzá. Az OS letölthető ingyenesen a [raspberrypi.com](https://www.raspberrypi.com/software/operating-systems/) oldalról, telepítése pedig egyszerű: [Telepítési lépések](https://namerre.hu/raspberry-pi-os-operacios-rendszer-telepitese-a-raspberry-pi-mini-pc-re/)
 
-**# Felmerülő problémák**
+
+![Raspberry pi operating system](https://www.techcoil.com/blog/wp-content/uploads/Raspbian-Buster-first-time-setup-wizard-animation.gif)
+# **Felmerülő problémák**
 1. **Chip hiány**, így a beszerzés körülményessé vált.
 2. Az eredeti tokba a kamerát nem tudtuk volna beépíteni, így egy másik, direkt erre a célra lévő tokot választottunk.
 3. A Mini HDMI porthoz, hogy tudjunk csatlakozni a monitorunkhoz, szükségünk volt egy Mini HDMI to HDMI átalakítóra. Továbbá az átalakítónk és az új tokunk nem volt kompatibilis, így abból le kellett faragnunk, hogy működés közben többé ne csúszhasson ki.
@@ -82,7 +84,7 @@ Szenzor csatlakoztatása:
 
 
 
-Raspberry Pi Zero W pinout 
+Raspberry Pi Zero W pin kiosztása
 
 
 ![Raspberry Pi Zero W pinout](https://www.seeedstudio.com/blog/wp-content/uploads/2019/11/image-18.png)
