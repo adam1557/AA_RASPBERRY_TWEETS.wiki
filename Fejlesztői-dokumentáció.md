@@ -1,8 +1,8 @@
 # **Témaválasztás**
-Projektünknek azért a Twitter bot témát választottuk, ugyanis számunka a Mikroelektromechanikai rendszerekek tantárgyig ismeretlen volt a Raspberry Pi világa, így érdekesnek és lehetőségekkel telinek találtuk a Twitter fejlesztői fiókhozzáféréssel és a kis mikroszámítógép kombinációjával megnyíló lehetőségek tárházát.
+Projektünknek azért a Twitter bot témát választottuk, ugyanis számunka a [Mikroelektromechanikai rendszerek](https://szelearning.sze.hu/mod/page/view.php?id=163542) tantárgyig ismeretlen volt a Raspberry Pi világa, így érdekesnek és lehetőségekkel telinek találtuk a Twitter fejlesztői fiókhozzáféréssel és a kis mikroszámítógép kombinációjával megnyíló lehetőségek tárházát.
 
 # **Tervezési fázis**
-**## Melyik Raspberryt válasszuk?**
+## **Melyik Raspberryt válasszuk?**
 Az első kérdésünkre sokáig kerestük a választ, ugyanis ez egy többismeretlenes egyenletnek bizonyult. A járványhelyzet végett kialakult chip-hiány azzal a negatív hatással volt a tervezésünkre, hogy Magyarországon a Webshopok 95%-a nem rendelkezett egyáltalán Raspberryvel, a maradék 5% is csak 2022-es szállít tudott garantálni. Így maradt a Facebook Marketplace, a Jófogás, és a Hardverapró. Több mint 8 eladóval való konzultáció után sikerült egyet vásárolnunk, mégpedig egy Raspberry Pi Zero W -t, amiben a külön modul nélkül használható a Bluetooth és a Wi-Fi szolgáltatás.
 
 ![Raspberry Pi Zero W](https://cdn.prohardver.hu/dl/cnt/2017-02/135638s.jpg)
@@ -10,12 +10,21 @@ Az első kérdésünkre sokáig kerestük a választ, ugyanis ez egy többismere
 ## **Hardver és Szoftver specifikációk**
 ### Tápegység
 Szükségünk volt egy tápra, amiből mindenképpen az eredetit szerettük volna megvásárolni, és nagy szerencsénkre gyorsan találtunk is egyet. 
+
+
+![Tápegység](https://www.hestore.hu/images/comp/full/UDQgSVNQUlU.jpg)
 ### SD kártya - 32GB
 Ugyan az AA_RASPBERRY_TWEETS robotunkon futó _**Raspberry Pi OS**_ telepítéséhez és használatához elég lett volna egy kisebb is, de mi a tesztek és a képek tárolása miatt egy 32GB-os beszerzése mellett döntöttünk.
+
+![SD kártya](https://ce8dc832c.cloudimg.io/v7/_cdn_/22/4C/B0/00/0/771106_1.jpg?width=640&height=480&wat=1&wat_url=_tme-wrk_%2Ftme_new.png&wat_scale=100p&ci_sign=246ed40d184d275058529fdf8b3c80948c703895)
 ### Kamera modul - Raspberry cam v1.2
 A kezdeti internetről letöltött képek adatbázisban való tárolása, és azok meghívása majd Twitter posztolása ötletet elvetettük, és beépítettünk egy kamera modult, ugyanis úgy gondoltuk ez pozitívabb hatást kelthet majd, és talán jobban tükrözi az órán megszerzett ismeretek használatát.
+
+![Raspberry Cam V1.2 ](https://images.squarespace-cdn.com/content/v1/59b037304c0dbfb092fbe894/1569785609730-ZNHUH6VNXQYN74XLDHIT/picamera_front.JPG?format=2500w)
 ### Szenzor - AM2302-DHT22
 Emellett a viszonylag gyors, és pontos hőmérséklet és páratartalom mellett döntöttünk, ugyanis sok helyen ajánlották, és előszeretettel használják világszerte Raspberryvel kapcsolatos projektekhez.
+
+![Am2302-DHT22 szenzor](https://s13emagst.akamaized.net/products/29628/29627209/images/res_f5db6815244d496155752d671737b280.jpg)
 ### "Gépház"->Tok
 Az alapgép vásárlásakor járt hozzá egy tok is, azonban ehelyett egy másikat kellett beszereznünk, amit később a "felmerülő problémák" címszó alatt kifejtünk.
 
@@ -32,10 +41,12 @@ A kis Twitter robotunkon csak egyetlen USB-C port volt, azonban mi szerettünk v
 
 ![USB-HUB](https://2.pcx.hu/pcx_upload/termek-kepek/74/b/GembirdUHB-OTG-02OTG3portosUSB2.0HUB_1.jpeg)
 ### Twitter fejlesztői fiók igénylése
-A lehetőség mindenki számára adott, [LINK](https://developer.twitter.com )-re kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
+A lehetőség mindenki számára adott, a: [TWITTER FEJLESZTŐ LESZEK](https://developer.twitter.com )likre kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
+
+![Twitter fejlesztoi fiok](https://miro.medium.com/max/1838/1*gRuxCZ9OMORkBWy8PiNU1g.png)
 
 ### Raspberry Pi OS
-Mmaga az operációs rendszer telepítése egyszerű, csupán egy SD kártya olvasására alkalmas laptop szükséges hozzá. Az OS letölthető ingyenesen a [LINK](https://www.raspberrypi.com/software/operating-systems/)-oldalról, telepítése pedig egyszerű: [Telepítési lépések](https://namerre.hu/raspberry-pi-os-operacios-rendszer-telepitese-a-raspberry-pi-mini-pc-re/)
+Mmaga az operációs rendszer telepítése egyszerű, csupán egy SD kártya olvasására alkalmas laptop szükséges hozzá. Az OS letölthető ingyenesen a [raspberrypi.com](https://www.raspberrypi.com/software/operating-systems/)-oldalról, telepítése pedig egyszerű: [Telepítési lépések](https://namerre.hu/raspberry-pi-os-operacios-rendszer-telepitese-a-raspberry-pi-mini-pc-re/)
 
 **# Felmerülő problémák**
 1. **Chip hiány**, így a beszerzés körülményessé vált.
