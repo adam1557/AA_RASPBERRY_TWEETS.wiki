@@ -1,12 +1,11 @@
-**#Témaválasztás**
-
+**# Témaválasztás**
 Projektünknek azért a Twitter bot témát választottuk, ugyanis számunka a Mikroelektromechanikai rendszerekek tantárgyig ismeretlen volt a Raspberry Pi világa, így érdekesnek és lehetőségekkel telinek találtuk a Twitter fejlesztői fiókhozzáféréssel és a kis mikroszámítógép kombinációjával megnyíló lehetőségek tárházát.
 
 **#Tervezési fázis**
 **## Melyik Raspberryt válasszuk?**
 Az első kérdésünkre sokáig kerestük a választ, ugyanis ez egy többismeretlenes egyenletnek bizonyult. A járványhelyzet végett kialakult chip-hiány azzal a negatív hatással volt a tervezésünkre, hogy Magyarországon a Webshopok 95%-a nem rendelkezett egyáltalán Raspberryvel, a maradék 5% is csak 2022-es szállít tudott garantálni. Így maradt a Facebook Marketplace, a Jófogás, és a Hardverapró. Több mint 8 eladóval való konzultáció után sikerült egyet vásárolnunk, mégpedig egy Raspberry Pi Zero W -t, amiben a külön modul nélkül használható a Bluetooth és a Wi-Fi szolgáltatás.
 
-## **Kiegészítők és kellékek**
+## **Hardver és Szoftver specifikációk**
 ### Tápegység
 Szükségünk volt egy tápra, amiből mindenképpen az eredetit szerettük volna megvásárolni, és nagy szerencsénkre gyorsan találtunk is egyet. 
 ### SD kártya - 32GB
@@ -16,5 +15,77 @@ A kezdeti internetről letöltött képek adatbázisban való tárolása, és az
 ### Szenzor - AM2302-DHT22
 Emellett a viszonylag gyors, és pontos hőmérséklet és páratartalom mellett döntöttünk, ugyanis sok helyen ajánlották, és előszeretettel használják világszerte Raspberryvel kapcsolatos projektekhez.
 ### "Gépház"->Tok
-Az alapgép vásárlásakor járt hozzá egy tok is, azonban ehelyett egy másikat kellett beszereznünk, amiről később a felm
+Az alapgép vásárlásakor járt hozzá egy tok is, azonban ehelyett egy másikat kellett beszereznünk, amit később a "felmerülő problémák" címszó alatt kifejtünk.
+### Mini HDMI to HDMI átalakító
+A Raspberry Pi Zero W-n egy Mini HDMI port található, így a monitorhoz való csatlakoztatás végett szükségünk volt egy átalakítóra.
+
+### USB HUB - Gembird UHB-OTG-02 OTG 3 portos USB2.0 HUB
+A kis Twitter robotunkon csak egyetlen USB-C port volt, azonban mi szerettünk volna csatlakoztatni hozzá billentyűzetet és egeret is, így szükségünk volt egy USB HUB-ra, ami egy USB-C-ből 2 USB-A és egy USB-C töltőhellyel rendelkezik. (Így már Pendriveot is tudtunk csatlakoztatni)
+
+### Twitter fejlesztői fiók igénylése
+A lehetőség mindenki számára adott, [LINK](https://developer.twitter.com )-re kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
+
+### Raspberry Pi OS
+Mmaga az operációs rendszer telepítése egyszerű, csupán egy SD kártya olvasására alkalmas laptop szükséges hozzá. Az OS letölthető ingyenesen a [LINK](https://www.raspberrypi.com/software/operating-systems/)-oldalról, telepítése pedig egyszerű: [Telepítési lépések](https://namerre.hu/raspberry-pi-os-operacios-rendszer-telepitese-a-raspberry-pi-mini-pc-re/)
+
+**# Felmerülő problémák**
+1. **Chip hiány**, így a beszerzés körülményessé vált.
+2. Az eredeti tokba a kamerát nem tudtuk volna beépíteni, így egy másik, direkt erre a célra lévő tokot választottunk.
+3. A Mini HDMI porthoz, hogy tudjunk csatlakozni a monitorunkhoz, szükségünk volt egy Mini HDMI to HDMI átalakítóra. Továbbá az átalakítónk és az új tokunk nem volt kompatibilis, így abból le kellett faragnunk, hogy működés közben többé ne csúszhasson ki.
+4. Az egy USB-C port kevésnek bizonyult, az egér, billentyűzet, pendrive csatlakoztatása végett szükségünk volt egy USB HUB-ra.
+
+**# Rendszerkövetelmények**
+A Twitter posztolás miatt internetkapcsolat szükséges a működéshez.
+Továbbá néhány feltételnek teljesülnie kell ahhoz, hogy a kódunk működhessen:
+`coverage==3.6.0`
+`requests>=2.1.0`
+`requests_oauthlib>=0.4.0`
+`python-coveralls==2.1.0`
+`nose-cov==1.6`
+`responses==0.3.0`
+`six>=1.10.0`
+`PySocks>=1.5.7`
+
+**# Összeszerelés/Áramköri rajzok**
+### Tok
+A Raspberryt könnyen beillesztettük a tokba, csak bele kellett pattintani.
+### Kamera
+A CSI portba való illesztése, és a Raspberry bekapcsolása után a "Raspberry Pi Configuration utility" menüben engedélyezni kellett a kamera hozzáférést, ugyanis az alapértelmezetten letiltásra került, majd a konzol megnyitása után a `raspistill -o image.jpg` paranccsal tesztelhető is újonnan beszerelt kameránk.
+### Szenzor - AM2302-DHT22
+Az összekötése nem volt nehéz dolog, azonban előtte szükségünk volt a lábak nyáklapra való forrasztására is, amit ezután a tutorial videó után könnyen abszolváltunk is. [Forrasztás TUTORIAL](https://www.youtube.com/watch?v=LH3E0l8aSqM) ![https://i.stack.imgur.com/publF.jpg](Szenzor csatlakoztatása)
+![Raspberry Pi Zero W pinout](https://www.seeedstudio.com/blog/wp-content/uploads/2019/11/image-18.png)
+
+**# Kód részletezése**
+`#-*- coding: utf-8 -*-` -->UTF-8 kódolás az ékezetek miatt
+`import sys` -->Konstansokkal, Funkciókkal, Metódusokkal kapcsolatos segítséget nyújt a Python fordítójának.
+`from twython import Twython` --> Twitter API-hoz használható csomag [TWYTHON](https://twython.readthedocs.io/en/latest/)
+`import Adafruit_DHT` --> DHT szenzorokhoz, többek közt AM2302-DHT22 szenzorunkhoz használható. [ADAFRUIT-GIT](https://github.com/adafruit/Adafruit_Python_DHT)
+`import tweepy` --> Python könyvtár TWITTERHEZ [https://www.tweepy.org](TWEEPY)
+`from subprocess import call` --> Call metódus használata végett szükséges
+`from datetime import datetime` -->Dátum használatához szükséges
+`API_KULCS = 'WhBF8H3Q4uIcQSCEnfDbV2gUn'` --> Twitter nyilvános API kulcs
+`API_KULCS_TITKOS = 'Qw25YmYlk1SMwB7GTjxProRXrU6bRApeik7C7h37IdBpbh7icU'` --> Twitter titkos API kulcs
+`HOZZAFERES_KULCS = '2762628255-l5f7d7sxqyyoK0PR4gbMCQzSz6RFvQN0L9rqwnI'` --> Twitter nyilvános hozzáférési kulcs
+`HOZZAFERES_KULCS_TITKOS = 'b5K30HuugSCi1IAQ6jQZZi8u2wQMjbjFJGNRDc0MmlEBy'` --> Twitter titkosAPI kulcs
+`api=Twython(API_KULCS,API_KULCS_TITKOS,HOZZAFERES_KULCS,HOZZAFERES_KULCS_TITKOS)`
+`sensor=22`
+`pin=4`
+`h, t = Adafruit_DHT.read_retry(sensor,pin)` --> Szenzorunkról való hőmérséklet és páratartalom beolvasása, a 4-es pinről, a szenzorunk pedig DHT22-es(fentbb)
+`BEV=('AZ AA_RASPBERRY_TWEETS ISMÉT JELENTKEZIK:\n\n')`
+`FO= ('A hőmérséklet: {0:0.1f} celsuius-fok, a páratartalom: {1:0.1f}%.'.format(t,h))`
+`i = datetime.now()`
+`datum_most = i.strftime('%Y%m%d-%H%M%S')` -->dátumból string típusúvá alakítás.
+`fenykep_nev = datum_most + '.jpg'`
+`cmd = 'raspistill -t 500 -w 1024 -h 768 -o /home/pi/' + fenykep_nev` --> fénykép készítése, tárolása, elnevezése
+`call ([cmd], shell=True)`
+`auth = tweepy.OAuthHandler(API_KULCS, API_KULCS_TITKOS)`
+`auth.set_access_token(HOZZAFERES_KULCS, HOZZAFERES_KULCS_TITKOS)`
+`api = tweepy.API(auth)`
+`foto_eleresiut = '/home/pi/' + fenykep_nev` --> fénykép hozzáférési útvonala
+`BEF = '\n\nA TWEET alján található  pillanatkép az AA_RASPBERRY_TWEETS állomáson  lett megörökítve, az alábbi dátummal: ' + i.strftime('%Y/%m/%d %H:%M:%S')`
+`api.update_with_media(foto_eleresiut, status=BEV+FO+BEF)` --> update_with_media lehetővé teszi a szöveg mellett a kép hozzáadását, míg a sima update csupán a szöveg hozzáadását engedi.
+
+**# Működés közben**
+Bemutatás előtt egy benti és egy kinti működési megvalósulást teszteltünk, amelyek megtekinthetőek itt: [A KÉT TESZT](https://twitter.com/Adamcapitain)
+
 
