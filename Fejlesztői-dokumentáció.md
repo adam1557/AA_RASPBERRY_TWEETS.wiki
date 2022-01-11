@@ -41,7 +41,7 @@ A kis Twitter robotunkon csak egyetlen USB-C port volt, azonban mi szerettünk v
 
 ![USB-HUB](https://2.pcx.hu/pcx_upload/termek-kepek/74/b/GembirdUHB-OTG-02OTG3portosUSB2.0HUB_1.jpeg)
 ### Twitter fejlesztői fiók igénylése
-A lehetőség mindenki számára adott, a: [Twitter fejlesztő leszek](https://developer.twitter.com ) linre kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
+A lehetőség mindenki számára adott, a következő: [Twitter fejlesztő leszek](https://developer.twitter.com ) linre kattintással. Az előző mondat kiegészítéseként, egy pár éve itt a lépések véget is értek, azonban számos visszaélés történt a Twitter jelentései szerint, így megszigorították az igénylést, számos kérdésre kell válaszolni (Például: Mire lesz használva a fejlesztői hozzáférés?;Milyen adatokat fogunk gyűjteni? Iskolai vagy magáncélú projekt? Stb...)A kérelmünk benyújtás után, nekünk 3 munkanapon belül elfogadásra került, azonban hallottunk olyanról is ahol akár egy hetet is igénybe vett a felülvizsgálat.
 
 ![Twitter fejlesztoi fiok](https://miro.medium.com/max/1838/1*gRuxCZ9OMORkBWy8PiNU1g.png)
 
@@ -56,16 +56,32 @@ Mmaga az operációs rendszer telepítése egyszerű, csupán egy SD kártya olv
 3. A Mini HDMI porthoz, hogy tudjunk csatlakozni a monitorunkhoz, szükségünk volt egy Mini HDMI to HDMI átalakítóra. Továbbá az átalakítónk és az új tokunk nem volt kompatibilis, így abból le kellett faragnunk, hogy működés közben többé ne csúszhasson ki.
 4. Az egy USB-C port kevésnek bizonyult, az egér, billentyűzet, pendrive csatlakoztatása végett szükségünk volt egy USB HUB-ra.
 
-**# Rendszerkövetelmények**
+# **Rendszerkövetelmények**
 A Twitter posztolás miatt internetkapcsolat szükséges a működéshez.
 Továbbá néhány feltételnek teljesülnie kell ahhoz, hogy a kódunk működhessen:
+
+
 `coverage==3.6.0`
+
+
 `requests>=2.1.0`
+
+
 `requests_oauthlib>=0.4.0`
+
+
 `python-coveralls==2.1.0`
+
+
 `nose-cov==1.6`
+
+
 `responses==0.3.0`
+
+
 `six>=1.10.0`
+
+
 `PySocks>=1.5.7`
 
 # **Összeszerelés/Áramköri rajzok**
@@ -98,13 +114,13 @@ Raspberry Pi Zero W pin kiosztása
 `import sys` -->Konstansokkal, Funkciókkal, Metódusokkal kapcsolatos segítséget nyújt a Python fordítójának.
 
 
-`from twython import Twython` --> Twitter API-hoz használható csomag [TWYTHON](https://twython.readthedocs.io/en/latest/)
+`from twython import Twython` --> Twitter API-hoz használható csomag [->TWYTHON<-](https://twython.readthedocs.io/en/latest/)
 
 
-`import Adafruit_DHT` --> DHT szenzorokhoz, többek közt AM2302-DHT22 szenzorunkhoz használható. [ADAFRUIT-GIT](https://github.com/adafruit/Adafruit_Python_DHT)
+`import Adafruit_DHT` --> DHT szenzorokhoz, többek közt AM2302-DHT22 szenzorunkhoz használható. [->ADAFRUIT-GIT<-](https://github.com/adafruit/Adafruit_Python_DHT)
 
 
-`import tweepy` --> Python könyvtár TWITTERHEZ [https://www.tweepy.org](TWEEPY)
+`import tweepy` --> Python könyvtár TWITTERHEZ [->TWEEPY<-](https://www.tweepy.org)
 
 
 `from subprocess import call` --> Call metódus használata végett szükséges
@@ -176,6 +192,21 @@ Raspberry Pi Zero W pin kiosztása
 `api.update_with_media(foto_eleresiut, status=BEV+FO+BEF)` --> update_with_media lehetővé teszi a szöveg mellett a kép hozzáadását, míg a sima update csupán a szöveg hozzáadását engedi.
 
 # **Működés közben**
-Bemutatás előtt egy benti és egy kinti működési megvalósulást teszteltünk, amelyek megtekinthetőek itt:  [A KÉT TESZT](https://twitter.com/Adamcapitain)
+Egy szobahőmérsékleti és egy szabadlevegős működési megvalósulást teszteltünk, amelyek eredményei a következők lettek:  
+
+
+### Szobahőmérsékleti teszt:
+
+
+![Szobahőmérsékleti teszt1](https://i.imgur.com/8psHz58.png)
+
+
+### Szabadlevegős teszt:
+
+
+![Kinti teszt](https://i.imgur.com/Ux6SjoV.png)
+
+
+### Vagy tekintsd meg Twitteren: [->KATT<-](https://twitter.com/Adamcapitain)
 
 
